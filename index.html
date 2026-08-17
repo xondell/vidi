@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="vidi — local-first AI video editor with automatic highlights, full English subtitles and AI summaries.">
+  <meta name="theme-color" content="#07100a">
+  <title>vidi — local-first AI video editor</title>
+  <link rel="icon" href="./assets/logo.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<nav>
+  <div class="container nav">
+    <a class="brand" href="#"><img src="./assets/logo.svg" alt=""><span>vidi</span></a>
+    <div class="links">
+      <a href="#features" data-i18n="navFeatures">Features</a>
+      <a href="#how" data-i18n="navHow">How it works</a>
+      <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+      <a href="#install" data-i18n="navInstall">Install</a>
+      <div class="lang"><button data-lang="en" class="active">EN</button><button data-lang="ru">RU</button></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container hero">
+    <div>
+      <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Local-first AI video editor</span></div>
+      <h1 data-i18n="heroTitle">Edit long video with <span class="gradient">AI</span>, on your machine.</h1>
+      <p class="lead" data-i18n="heroLead">vidi turns long interviews and research footage into concise videos with automatic highlights, full English subtitles, separate audio support and AI summaries — while the heavy video work stays on your computer.</p>
+      <div class="badges">
+        <span class="chip">Ubuntu</span><span class="chip">faster-whisper</span><span class="chip">FFmpeg</span><span class="chip">Google Gemini</span><span class="chip">local-first</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" data-download href="./downloads/vidi-ubuntu.zip">↓ <span data-i18n="download">Download vidi for Ubuntu</span></a>
+        <a class="btn" data-repo href="https://github.com/" target="_blank" rel="noopener">↗ <span data-i18n="source">View source</span></a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="window-head"><span class="win-dot"></span><span class="win-dot"></span><span class="win-dot"></span></div>
+      <div class="window-body pipeline">
+        <div class="step"><div class="num">1</div><div><b data-i18n="p1">Video / audio</b><span data-i18n="p1s">Choose a video and optional separate audio track.</span></div></div>
+        <div class="step"><div class="num">2</div><div><b data-i18n="p2">Whisper</b><span data-i18n="p2s">Speech is transcribed locally with timestamps.</span></div></div>
+        <div class="step"><div class="num">3</div><div><b data-i18n="p3">Gemini</b><span data-i18n="p3s">Transcript is analyzed, translated and summarized.</span></div></div>
+        <div class="step"><div class="num">4</div><div><b data-i18n="p4">FFmpeg</b><span data-i18n="p4s">Best moments are cut and subtitles are burned in.</span></div></div>
+        <div class="step"><div class="num">5</div><div><b data-i18n="p5">Final files</b><span data-i18n="p5s">MP4, SRT, summary, transcript and edit plan.</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="whatTitle">Everything needed to turn raw interviews into a usable story.</h2>
+        <p data-i18n="whatLead">vidi was built for long, messy interview footage where manually finding the strongest moments takes too much time.</p>
+      </div>
+      <div class="grid3">
+        <article class="feature"><div class="icon">✦</div><h3 data-i18n="f1">Automatic highlight selection</h3><p data-i18n="f1p">AI ranks timestamped excerpts and builds a shorter, coherent edit around your project context.</p></article>
+        <article class="feature"><div class="icon">CC</div><h3 data-i18n="f2">Full English subtitles</h3><p data-i18n="f2p">Every spoken part retained in the final edit can receive synchronized English subtitles, not just occasional labels.</p></article>
+        <article class="feature"><div class="icon">♪</div><h3 data-i18n="f3">Separate audio track</h3><p data-i18n="f3p">Use a cleaner WAV/MP3 recording instead of camera audio and apply a synchronization offset when needed.</p></article>
+        <article class="feature"><div class="icon">Σ</div><h3 data-i18n="f4">Concise AI summary</h3><p data-i18n="f4p">Generate a short summary, key insights, project implications and an edit plan alongside the video.</p></article>
+        <article class="feature"><div class="icon">⌁</div><h3 data-i18n="f5">Local heavy processing</h3><p data-i18n="f5p">Whisper and FFmpeg run on your Ubuntu computer. Multi-gigabyte source video does not need to be uploaded to a video-processing cloud.</p></article>
+        <article class="feature"><div class="icon">{ }</div><h3 data-i18n="f6">Project-aware prompts</h3><p data-i18n="f6p">Tell vidi what your project is about so it can prioritize the evidence that actually matters.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <div class="section-head"><h2 data-i18n="howTitle">A local pipeline with a simple browser interface.</h2><p data-i18n="howLead">The interface runs at localhost. Your computer does the expensive media work; Google AI Studio receives transcript text for analysis and translation.</p></div>
+      <div class="flow">
+        <div class="feature"><div class="icon">01</div><h3>Source</h3><p>Video + optional audio</p></div>
+        <div class="feature"><div class="icon">02</div><h3>Whisper</h3><p>Local transcription</p></div>
+        <div class="feature"><div class="icon">03</div><h3>Gemini</h3><p>Analyze + translate</p></div>
+        <div class="feature"><div class="icon">04</div><h3>FFmpeg</h3><p>Cut + render</p></div>
+        <div class="feature"><div class="icon">05</div><h3>Export</h3><p>MP4 + SRT + summary</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="container">
+      <div class="section-head"><h2 data-i18n="privacyTitle">Know exactly what leaves your computer.</h2><p data-i18n="privacyLead">Local-first does not mean zero network use. vidi is explicit about the boundary.</p></div>
+      <div class="grid3">
+        <article class="feature"><div class="icon">⌂</div><h3 data-i18n="localTitle">Stays local</h3><p data-i18n="localText">Source video, source audio, Whisper processing, FFmpeg cuts and the final rendered MP4.</p></article>
+        <article class="feature"><div class="icon">↗</div><h3 data-i18n="cloudTitle">Sent to Gemini</h3><p data-i18n="cloudText">Transcript text and the project prompt when you enable AI analysis/translation. The source video itself is not sent by vidi to Gemini.</p></article>
+        <article class="feature"><div class="icon">🔑</div><h3>API key</h3><p>Your Google AI Studio API key is entered locally and used by the local backend for Gemini requests.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="container">
+      <div class="section-head"><h2 data-i18n="installTitle">Install on Ubuntu in a few commands.</h2><p data-i18n="installLead">The archive contains the local web app, setup scripts and GPU setup helper.</p></div>
+      <pre class="code">unzip vidi-ubuntu.zip -d vidi
+cd vidi
+
+chmod +x setup_ubuntu.sh setup_gpu.sh run.sh
+./setup_ubuntu.sh
+
+# Optional: NVIDIA acceleration
+./setup_gpu.sh
+
+./run.sh
+# Open http://127.0.0.1:7860</pre>
+      <div class="notice" style="margin-top:14px">For multi-gigabyte videos, use the app's <b>local file path</b> field instead of browser-uploading the file. This avoids making another huge local copy.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="download">
+        <div><h3 data-i18n="downloadTitle">Download vidi for Ubuntu</h3><p data-i18n="downloadText">Small archive; AI models are downloaded only when you run the app. Requires Ubuntu, Python 3, FFmpeg and a Google AI Studio API key for Gemini features.</p><div class="badges"><span class="chip" data-size>ZIP</span><span class="chip">source included</span></div></div>
+        <a class="btn primary" data-download href="./downloads/vidi-ubuntu.zip">↓ <span data-i18n="download">Download vidi for Ubuntu</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head"><h2 data-i18n="faqTitle">FAQ</h2></div>
+      <div class="faq">
+        <details><summary data-i18n="q1">Does vidi upload my 7 GB video to Google?</summary><p data-i18n="a1">No. The local application extracts/transcribes audio locally and sends transcript text to Gemini for analysis and translation. Video rendering stays on your machine.</p></details>
+        <details><summary data-i18n="q2">Can I use a separate microphone recording?</summary><p data-i18n="a2">Yes. You can choose a separate audio file and specify an offset if the audio recorder and camera did not start at exactly the same time.</p></details>
+        <details><summary data-i18n="q3">Do subtitles cover the whole final video?</summary><p data-i18n="a3">Yes. The current workflow creates synchronized English subtitles for every retained spoken segment in the final edit.</p></details>
+        <details><summary data-i18n="q4">Do I need an NVIDIA GPU?</summary><p data-i18n="a4">No. Whisper can fall back to CPU. An NVIDIA GPU can make transcription much faster when CUDA libraries are configured.</p></details>
+        <details><summary data-i18n="q5">What does Gemini do?</summary><p data-i18n="a5">Gemini analyzes the timestamped transcript, selects strong moments, translates subtitles and creates a concise summary. FFmpeg performs the actual video editing locally.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="container footer"><span data-i18n="foot">vidi · local-first AI video editing</span><span>Python · FFmpeg · faster-whisper · Gemini</span></div></footer>
+<script src="./site-config.js"></script>
+<script src="./assets/app.js"></script>
+</body></html>

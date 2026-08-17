@@ -1,0 +1,18 @@
+AgroDev is a Moldovan team participating in the Oxford Saïd Global Climate Tech Challenge.
+
+The project focuses on climate-resilient agriculture and food security. The product is intended to help farmers turn complex agricultural data into understandable actions and to help consumers understand food origin and quality through traceability.
+
+For interview editing, prioritize:
+- concrete climate/agriculture problems;
+- farmer pain points;
+- production decisions such as when, how much, and where;
+- inefficient or mistimed use of fertilizer, water, pesticides, and other inputs;
+- environmental consequences and resource waste;
+- barriers to adoption of modern agricultural technology;
+- examples showing that hardware or raw data alone are insufficient;
+- evidence from experts, farmers, or interviews;
+- simple explanations of how technology should help;
+- implications for AgroDev's product design;
+- traceability, consumer trust, food safety, and food security when supported by the source.
+
+Do not invent statistics or claims. Critical feedback is useful when it shows what the team learned or what the product should improve.

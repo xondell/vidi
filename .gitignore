@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+app/data/
+app/.cuda_env
+app/ollama.log
