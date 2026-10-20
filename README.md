@@ -219,6 +219,22 @@ The script:
 
 `vidi` is an early local-first project. Automatic selection quality depends on the transcript, project prompt, and selected Gemini model. Always review competition-critical or publication-critical edits before publishing them.
 
+## Run from a source checkout
+
+The repository root contains the download website. The actual editor lives in [app](app); run its setup scripts from that directory:
+
+```bash
+git clone https://github.com/xondell/vidi.git
+cd vidi/app
+chmod +x setup_ubuntu.sh setup_gpu.sh run.sh
+./setup_ubuntu.sh
+./run.sh
+```
+
+For optional GPU setup, run `./setup_gpu.sh` in the same directory. See [app/README.md](app/README.md) for editor-specific instructions and [app/requirements.txt](app/requirements.txt) for Python dependencies.
+
+To preview only the public download website, serve the repository root with `python3 -m http.server 8000`. This does not start the video editor, which runs separately on port 7860.
+
 ---
 
 <div align="center">
