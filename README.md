@@ -242,3 +242,17 @@ To preview only the public download website, serve the repository root with `pyt
 Built around a simple idea: **AI should help you find the story without forcing you to upload the entire raw video.**
 
 </div>
+
+## Локальная проверка текущей копии
+
+Из корня репозитория:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Откройте [http://127.0.0.1:8000](http://127.0.0.1:8000). Команда обслуживает статические файлы; она не запускает отдельный API или обработчик заявок.
+
+Файлы точки входа: [index.html](index.html) · [site-config.js](site-config.js).
+
+После правок проверьте переходы, кнопки и узкий экран. Если используются 3D-сцены, дополнительно проверьте вращение, масштаб и режим без WebGL.

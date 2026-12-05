@@ -94,3 +94,14 @@ Each job creates:
 - `translations_en.json`
 
 They are stored under `data/jobs/<job_id>/` and shown as download buttons in the browser.
+
+## Source checkout directory
+
+The commands in this document run inside `app/`, not the repository root. From the root:
+
+```sh
+cd app
+./run.sh
+```
+
+Run the setup steps first on a new machine. [requirements.txt](requirements.txt) defines editor dependencies; [the root README](../README.md) covers the download website and archive rebuild. Changing source files does not rebuild the packaged ZIP automatically.
